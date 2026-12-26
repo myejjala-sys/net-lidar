@@ -1,0 +1,18 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Real packet captures (NEVER commit personal traffic)
+*.pcapng
+*.pcap
+*.cap
+captures/*
+!captures/.gitkeep
+
+# Local env, logs, and OS junk
+.env
+*.log
+.DS_Store
+Thumbs.db
